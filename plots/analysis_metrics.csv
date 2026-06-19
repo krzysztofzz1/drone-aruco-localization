@@ -1,0 +1,4 @@
+flight,estimated_frames,time_offset_sec,rmse_x,rmse_y,rmse_z,rmse_total,mean_error,median_error,max_error,valid_samples,ate_rmse,rpe_rmse,rpe_delta_sec,rpe_pairs
+GX010280,1180,2.67,461.5,569.0,338.6,807.0,677.8,618.7,2124.1,1116,807.0,563.6,1.0,1095
+GX010282,1138,0.82,126.3,80.5,70.2,165.4,156.1,149.4,565.3,1138,165.4,114.5,1.0,1073
+GX010290,727,0.72,108.9,70.7,67.6,146.3,134.2,126.9,458.0,727,146.3,138.0,1.0,661

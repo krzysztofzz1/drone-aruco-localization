@@ -1,0 +1,17 @@
+# Drone pose estimation pipeline - runtime dependencies.
+# Versions pinned to the current .venv (Python 3.x) snapshot; relax with `>=` if
+# you need to upgrade transitively.
+
+# Computer vision (must be the *contrib* build for cv2.aruco)
+opencv-contrib-python==4.13.0.92
+
+# Numerics / data
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+
+# Excel marker file (data/mocap/ArUco_markers_3D.xlsx) reader used by pandas
+openpyxl==3.1.5
+
+# Plotting (3D trajectories, per-axis/error plots)
+matplotlib==3.10.9
